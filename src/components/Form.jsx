@@ -116,3 +116,10 @@ export default function Form() {
     </>
   );
 }
+
+/* 1. we use state objecct for form data management because it allows us to easily track and update the values of multiple form fields in a single place. This approach simplifies the handling of form inputs, especially when dealing with complex forms, and ensures that the component re-renders correctly when the form data changes. 
+
+2. The difference between a controled and an uncontrolled input is that a controlled input is managed by React state, where the value of the input is set by the state and updated through event handlers. An uncontrolled input, on the other hand, manages its own state internally and is accessed using refs. Controlled inputs provide better control over form data and are generally recommended for most use cases in React applications.
+
+3. Real time validation makes for a better user experience because it provides immediate feedback to users as they fill out the form. This allows users to correct errors or omissions right away, reducing frustration and improving the chances of successful form submission. Real-time validation can also help guide users through the form, ensuring that they understand the requirements and can complete the form accurately and efficiently.
+*/
